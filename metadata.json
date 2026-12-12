@@ -1,0 +1,6 @@
+{
+  "name": "FolioCraft",
+  "description": "Local-first resume builder and AI tailoring studio with strict ATS verification, version diffing, and print-ready PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
